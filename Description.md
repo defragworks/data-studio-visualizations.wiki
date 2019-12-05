@@ -1,0 +1,1 @@
+This visualization can draw data with radar chart using Chart.js library. Max number of metrics is up 2, and this possible to change background color for each metric.
