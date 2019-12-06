@@ -1,4 +1,4 @@
-# Radar Chart (by defrag.works)
+# Program Name: Radar Chart (by defrag.works)
 
 ## Privacy Policy
 
