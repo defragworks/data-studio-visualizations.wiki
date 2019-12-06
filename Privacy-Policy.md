@@ -1,5 +1,12 @@
-The developed community visualization program (by Take-a-Look) does not collect any input data, and only used for visualizing.
+# Radar Chart (by defrag.works)
 
-Also, this program contains following external libraries, and this program’s privacy policy does not contain these privacy policies.
-* dscc.js
-* Chart.js
+## Privacy Policy
+
+### About data collection
+This visualization program which provided by defrag.works does not collect and send any input data, and also the program is using input data only for rendering chart.
+
+## Terms and Conditions
+We (defrag.works) provide this visualization program for free to use.
+
+Also, this program contains following external libraries, and possible to confirm license by following link.
+* [Chart.js (MIT License)](https://github.com/chartjs/Chart.js/blob/master/LICENSE.md)
